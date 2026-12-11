@@ -1,3 +1,9 @@
+> **Deprecated**
+>
+> This repository is no longer actively maintained and is no longer used by the DSDP platform.
+>
+> It is retained for historical reference. No further releases, bug fixes or security updates are planned.
+
 # ddm-starter-juel-function
 
 ### Overview
